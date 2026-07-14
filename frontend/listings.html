@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Browse listings — HomieMatch AI</title>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+<div id="topbar-mount"></div>
+
+<main class="page container">
+  <nav class="breadcrumb"><a href="/index.html">Home</a><span class="sep">/</span>Browse listings</nav>
+  <h1 style="margin-bottom: var(--space-5);">Browse listings</h1>
+
+  <div class="search-layout">
+    <aside class="filters-panel">
+      <div class="card">
+        <div class="field">
+          <label for="f-keyword">Keyword</label>
+          <input id="f-keyword" type="text" placeholder="e.g. sunny, near metro">
+        </div>
+        <div class="field">
+          <label for="f-city">City</label>
+          <input id="f-city" type="text" placeholder="e.g. Pune">
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-min-budget">Min rent</label>
+            <input id="f-min-budget" type="number" min="0" placeholder="0">
+          </div>
+          <div class="field">
+            <label for="f-max-budget">Max rent</label>
+            <input id="f-max-budget" type="number" min="0" placeholder="No limit">
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-room-type">Room type</label>
+          <select id="f-room-type">
+            <option value="">Any</option>
+            <option value="PRIVATE_ROOM">Private room</option>
+            <option value="SHARED_ROOM">Shared room</option>
+            <option value="STUDIO">Studio</option>
+            <option value="ENTIRE_PLACE">Entire place</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-furnishing">Furnishing</label>
+          <select id="f-furnishing">
+            <option value="">Any</option>
+            <option value="FURNISHED">Furnished</option>
+            <option value="SEMI_FURNISHED">Semi-furnished</option>
+            <option value="UNFURNISHED">Unfurnished</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-gender">Preferred tenant gender</label>
+          <select id="f-gender">
+            <option value="">Any</option>
+            <option value="MALE">Male</option>
+            <option value="FEMALE">Female</option>
+            <option value="ANY">No preference</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-available">Available from (on or before)</label>
+          <input id="f-available" type="date">
+        </div>
+        <button class="btn btn-ghost btn-block" id="clear-filters">Clear filters</button>
+      </div>
+    </aside>
+
+    <section>
+      <div class="results-toolbar">
+        <span class="mono" id="results-count" style="color:var(--text-dim); font-size:0.85rem;">Loading…</span>
+        <div class="field" style="margin: 0; min-width: 220px;">
+          <select id="sort-select">
+            <option value="NEWEST">Newest listings</option>
+            <option value="HIGHEST_COMPATIBILITY">Highest compatibility</option>
+            <option value="LOWEST_RENT">Lowest rent</option>
+            <option value="HIGHEST_RENT">Highest rent</option>
+            <option value="OLDEST">Oldest listings</option>
+          </select>
+        </div>
+      </div>
+      <div class="results-grid" id="results-grid"></div>
+      <div class="pagination" id="pagination"></div>
+    </section>
+  </div>
+</main>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/theme-toggle.js"></script>
+<script src="js/auth-guard.js"></script>
+<script src="js/listings.js"></script>
+</body>
+</html>

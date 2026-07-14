@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin — HomieMatch AI</title>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+<div id="topbar-mount"></div>
+
+<main class="page container">
+  <h1 style="margin-bottom: var(--space-4);">Platform administration</h1>
+
+  <div class="stat-strip" id="stat-strip">
+    <div class="card skeleton" style="height:80px;"></div>
+    <div class="card skeleton" style="height:80px;"></div>
+    <div class="card skeleton" style="height:80px;"></div>
+    <div class="card skeleton" style="height:80px;"></div>
+  </div>
+  <div class="stat-strip" id="stat-strip-2" style="margin-top:0;">
+    <div class="card skeleton" style="height:80px;"></div>
+    <div class="card skeleton" style="height:80px;"></div>
+    <div class="card skeleton" style="height:80px;"></div>
+    <div class="card skeleton" style="height:80px;"></div>
+  </div>
+
+  <div class="admin-tabs">
+    <button class="active" data-tab="activity">Recent activity</button>
+    <button data-tab="users">Users</button>
+    <button data-tab="listings">Listings</button>
+  </div>
+
+  <section id="tab-activity" class="admin-tab-panel"></section>
+
+  <section id="tab-users" class="admin-tab-panel" style="display:none;">
+    <div class="admin-toolbar">
+      <input type="text" id="user-search" placeholder="Search by name or email" style="flex:1; background:transparent; border:1.5px solid var(--line-dim); border-radius:var(--radius); padding:8px 10px; color:var(--text);">
+    </div>
+    <div id="users-table"></div>
+  </section>
+
+  <section id="tab-listings" class="admin-tab-panel" style="display:none;">
+    <div class="admin-toolbar">
+      <input type="text" id="listing-search" placeholder="Search by title or city" style="flex:1; background:transparent; border:1.5px solid var(--line-dim); border-radius:var(--radius); padding:8px 10px; color:var(--text);">
+    </div>
+    <div id="listings-table"></div>
+  </section>
+</main>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/theme-toggle.js"></script>
+<script src="js/auth-guard.js"></script>
+<script src="js/admin-dashboard.js"></script>
+</body>
+</html>

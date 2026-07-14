@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your profile — HomieMatch AI</title>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+<div id="topbar-mount"></div>
+
+<main class="page container">
+  <h1 style="margin-bottom: var(--space-5);">Your profile</h1>
+  <div class="profile-layout">
+    <div class="card" style="text-align:center;">
+      <div class="avatar-upload" id="avatar-box">
+        <span class="mono" style="color:var(--text-dim); font-size:0.7rem;">NO PHOTO</span>
+      </div>
+      <input type="file" id="photo-input" accept="image/png,image/jpeg,image/webp" class="visually-hidden">
+      <button class="btn btn-ghost btn-sm" id="upload-photo-btn">Upload photo</button>
+      <hr class="divider">
+      <div class="stat-block" style="align-items:center;">
+        <span class="stat-label">Profile completion</span>
+      </div>
+      <div class="completion-bar" style="margin: 10px 0;"><div class="fill" id="completion-fill" style="width:0%"></div></div>
+      <span class="mono" id="completion-text" style="font-size:0.78rem; color:var(--text-dim);">0%</span>
+    </div>
+
+    <form class="card" id="profile-form" novalidate>
+      <div class="field-row">
+        <div class="field">
+          <label for="fullName">Full name</label>
+          <input id="fullName" required>
+        </div>
+        <div class="field">
+          <label for="phoneNumber">Phone number</label>
+          <input id="phoneNumber" type="tel">
+        </div>
+      </div>
+      <div class="field">
+        <label for="bio">Bio</label>
+        <textarea id="bio" maxlength="1000" placeholder="A short introduction future flatmates will see."></textarea>
+      </div>
+
+      <div id="tenant-fields">
+        <div class="field">
+          <label for="occupation">Occupation</label>
+          <input id="occupation" maxlength="120">
+        </div>
+        <div class="field">
+          <label for="preferredLocation">Preferred location</label>
+          <input id="preferredLocation" maxlength="120" placeholder="e.g. Koregaon Park, Pune">
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="budgetMin">Budget min</label>
+            <input id="budgetMin" type="number" min="0">
+          </div>
+          <div class="field">
+            <label for="budgetMax">Budget max</label>
+            <input id="budgetMax" type="number" min="0">
+          </div>
+        </div>
+        <div class="field">
+          <label for="preferredMoveInDate">Preferred move-in date</label>
+          <input id="preferredMoveInDate" type="date">
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-primary" id="submit-btn">Save profile</button>
+    </form>
+  </div>
+</main>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/theme-toggle.js"></script>
+<script src="js/auth-guard.js"></script>
+<script src="js/profile.js"></script>
+</body>
+</html>

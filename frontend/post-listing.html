@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Post a room — HomieMatch AI</title>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+<div id="topbar-mount"></div>
+
+<main class="page container" style="max-width: 720px;">
+  <nav class="breadcrumb"><a href="/owner-dashboard.html">Dashboard</a><span class="sep">/</span>Post a room</nav>
+  <h1 id="form-heading" style="margin-bottom: 6px;">Post a room</h1>
+  <p style="color:var(--text-dim); margin-bottom: var(--space-5);">Give tenants enough detail to judge fit at a glance — precise location and dates sharpen the AI compatibility score.</p>
+
+  <form id="listing-form" class="card" novalidate>
+    <div class="field">
+      <label for="title">Title</label>
+      <input id="title" required maxlength="150" placeholder="e.g. Sunny private room near tech park">
+    </div>
+    <div class="field">
+      <label for="description">Description</label>
+      <textarea id="description" required maxlength="3000" placeholder="Describe the room, the flat, and what kind of flatmate you're looking for."></textarea>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="monthlyRent">Monthly rent</label>
+        <input id="monthlyRent" type="number" min="1" required>
+      </div>
+      <div class="field">
+        <label for="securityDeposit">Security deposit</label>
+        <input id="securityDeposit" type="number" min="0">
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="city">City</label>
+        <input id="city" required maxlength="100">
+      </div>
+      <div class="field">
+        <label for="area">Area / locality</label>
+        <input id="area" required maxlength="100">
+      </div>
+    </div>
+    <div class="field">
+      <label for="fullAddress">Full address</label>
+      <input id="fullAddress" required maxlength="300">
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="availableFrom">Available from</label>
+        <input id="availableFrom" type="date" required>
+      </div>
+      <div class="field">
+        <label for="maxOccupancy">Max occupancy</label>
+        <input id="maxOccupancy" type="number" min="1" required>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="roomType">Room type</label>
+        <select id="roomType" required>
+          <option value="PRIVATE_ROOM">Private room</option>
+          <option value="SHARED_ROOM">Shared room</option>
+          <option value="STUDIO">Studio</option>
+          <option value="ENTIRE_PLACE">Entire place</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="furnishingStatus">Furnishing</label>
+        <select id="furnishingStatus" required>
+          <option value="FURNISHED">Furnished</option>
+          <option value="SEMI_FURNISHED">Semi-furnished</option>
+          <option value="UNFURNISHED">Unfurnished</option>
+        </select>
+      </div>
+    </div>
+    <div class="field">
+      <label for="preferredTenantGender">Preferred tenant</label>
+      <select id="preferredTenantGender" required>
+        <option value="ANY">No preference</option>
+        <option value="MALE">Male</option>
+        <option value="FEMALE">Female</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="photos">Photos</label>
+      <input id="photos" type="file" accept="image/png,image/jpeg,image/webp" multiple>
+      <p class="hint" id="upload-hint">You can add photos after saving the listing.</p>
+      <div id="photo-preview" style="display:flex; gap:8px; margin-top:8px; flex-wrap:wrap;"></div>
+    </div>
+
+    <button type="submit" class="btn btn-primary btn-block" id="submit-btn">Save listing</button>
+  </form>
+</main>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/theme-toggle.js"></script>
+<script src="js/auth-guard.js"></script>
+<script src="js/post-listing.js"></script>
+</body>
+</html>

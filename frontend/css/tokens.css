@@ -1,0 +1,124 @@
+/* ==========================================================================
+   HomieMatch AI - Design Tokens
+   A clean, warm, modern marketplace look (think Airbnb/Zillow): light
+   canvas, generous white cards, soft elevation, a confident emerald brand
+   color and an amber accent that carries the AI compatibility score.
+   ========================================================================== */
+
+:root {
+  /* ---------- Light (default) ---------- */
+  --canvas:          #FAFAF8;
+  --surface:         #FFFFFF;
+  --surface-2:       #F4F3EF;
+  --border:          #E8E6E0;
+  --border-strong:   #D8D5CC;
+
+  --ink:             #14181F;
+  --ink-soft:        #676B75;
+  --ink-faint:       #9A9DA3;
+
+  --brand:           #1C8A5D;
+  --brand-strong:    #146B49;
+  --brand-soft:      rgba(28, 138, 93, 0.10);
+  --brand-soft-strong: rgba(28, 138, 93, 0.18);
+
+  --gold:            #F0A93E;
+  --gold-strong:     #C97F1E;
+  --gold-soft:       rgba(240, 169, 62, 0.14);
+
+  --danger:          #E5484D;
+  --danger-strong:   #C53137;
+  --danger-soft:     rgba(229, 72, 77, 0.10);
+
+  --good:            var(--brand);
+  --good-strong:     var(--brand-strong);
+  --good-soft:       var(--brand-soft);
+  --bad:             var(--danger);
+
+  /* Backward-compatible aliases used throughout components/pages */
+  --bg:              var(--canvas);
+  --bg-raised:       var(--surface);
+  --text:            var(--ink);
+  --text-dim:        var(--ink-soft);
+  --line:            var(--brand);
+  --line-dim:        var(--border-strong);
+  --grid-line:       var(--border);
+  --accent:          var(--gold);
+  --accent-strong:   var(--gold-strong);
+  --surface-alpha:   rgba(20, 24, 31, 0.04);
+  --ink-navy:        var(--ink);
+
+  --font-display: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  --font-body:    'Inter', 'Segoe UI', sans-serif;
+  --font-mono:    'IBM Plex Mono', 'Courier New', monospace;
+
+  --radius-sm: 8px;
+  --radius:    14px;
+  --radius-lg: 20px;
+  --radius-full: 999px;
+  --border-w: 1px;
+  --shadow-offset: 0px;
+
+  --shadow-xs: 0 1px 2px rgba(20, 24, 31, 0.05);
+  --shadow-sm: 0 2px 8px rgba(20, 24, 31, 0.06);
+  --shadow-md: 0 8px 24px rgba(20, 24, 31, 0.08);
+  --shadow-lg: 0 20px 48px rgba(20, 24, 31, 0.12);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+}
+
+/* ---------- Dark mode ---------- */
+:root[data-theme="dark"] {
+  --canvas:          #101317;
+  --surface:         #181B20;
+  --surface-2:       #1E2228;
+  --border:          #2A2E35;
+  --border-strong:   #383D45;
+
+  --ink:             #F2F3F5;
+  --ink-soft:        #9BA0AA;
+  --ink-faint:       #6C717B;
+
+  --brand:           #35C48C;
+  --brand-strong:    #29A576;
+  --brand-soft:      rgba(53, 196, 140, 0.14);
+  --brand-soft-strong: rgba(53, 196, 140, 0.22);
+
+  --gold:            #F5B94D;
+  --gold-strong:     #F7C567;
+  --gold-soft:       rgba(245, 185, 77, 0.16);
+
+  --danger:          #F2726A;
+  --danger-strong:   #F58F88;
+  --danger-soft:     rgba(242, 114, 106, 0.14);
+
+  --good:            var(--brand);
+  --good-strong:     var(--brand-strong);
+  --good-soft:       var(--brand-soft);
+  --bad:             var(--danger);
+
+  --bg:              var(--canvas);
+  --bg-raised:       var(--surface);
+  --text:            var(--ink);
+  --text-dim:        var(--ink-soft);
+  --line:            var(--brand);
+  --line-dim:        var(--border-strong);
+  --grid-line:       var(--border);
+  --accent:          var(--gold);
+  --accent-strong:   var(--gold-strong);
+  --surface-alpha:   rgba(0, 0, 0, 0.18);
+  --ink-navy:        var(--canvas);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.30);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.36);
+  --shadow-lg: 0 24px 56px rgba(0, 0, 0, 0.44);
+}
